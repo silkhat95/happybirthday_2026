@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f0">
+  <meta name="description" content="大好きなおばあちゃんへ。お誕生日おめでとう！">
+  <title>おばあちゃん、お誕生日おめでとう！</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="birthday-card">
+    <div class="sparkle sparkle-one" aria-hidden="true">✦</div>
+    <div class="sparkle sparkle-two" aria-hidden="true">✧</div>
+    <div class="flower flower-one" aria-hidden="true">✿</div>
+    <div class="flower flower-two" aria-hidden="true">❀</div>
+
+    <p class="eyebrow">A SPECIAL DAY</p>
+    <div class="cake" role="img" aria-label="ろうそくのついたバースデーケーキ">
+      <span class="candle-flame" aria-hidden="true">✦</span>
+      <span aria-hidden="true">🍰</span>
+    </div>
+    <p class="birthday-label">今日はとびきり特別な日</p>
+    <h1>おばあちゃん、<br><span>お誕生日おめでとう！</span></h1>
+    <p class="intro">いつもやさしくしてくれてありがとう。<br>笑顔いっぱいの、すてきな一年になりますように。</p>
+
+    <div class="divider" aria-hidden="true"><span>♥</span></div>
+
+    <button class="letter-button" id="letter-button" type="button" aria-expanded="false" aria-controls="letter">
+      <span aria-hidden="true">✉️</span> 
+    </button>
+    <section class="letter" id="letter" aria-live="polite" hidden>
+      <p>おばあちゃんへ</p>
+      <p>お誕生日おめでとう！<br>いつも笑顔で優しいおばあちゃんが大好きです！<br>これからもずっと元気でいてね！</p>
+      <p class="signature">智喜より</p>
+    </section>
+
+    <button class="celebrate-button" id="celebrate-button" type="button">
+      <span aria-hidden="true">🎉</span>
+    </button>
+    <p class="celebration-message" id="celebration-message" aria-live="polite"></p>
+    <p class="footer-note">たくさんの「おめでとう」をこめて <span aria-hidden="true"></span></p>
+  </main>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+</body>
+</html>
